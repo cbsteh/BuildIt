@@ -1,0 +1,11 @@
+FONT_TITLE, Helvetica-Bold
+FONT_NODE, Helvetica
+FONT_TITLE_SIZE, 12
+FONT_NODE_SIZE, 10
+SHAPE_VALUE, ellipse
+SHAPE_FORMULA, box
+SHAPE_EMPTY, doublecircle
+SHAPE_RANGE, parallelogram
+SHAPE_EXTERNAL, tripleoctagon
+STYLE_EDGE_RANGE, dashed
+OUTPUTFORMAT, gif
